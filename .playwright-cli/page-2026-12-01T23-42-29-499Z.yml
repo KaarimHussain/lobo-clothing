@@ -1,0 +1,65 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e80]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e81]:
+    - navigation "Main navigation" [ref=e82]:
+      - link "HOME" [ref=e83] [cursor=pointer]:
+        - /url: /
+      - link "SHOP ALL" [ref=e84] [cursor=pointer]:
+        - /url: /search
+      - link "ABOUT" [ref=e85] [cursor=pointer]:
+        - /url: /#about
+    - link "◢ ANDAAZ" [ref=e86] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e87]: ◢
+      - text: ANDAAZ
+    - generic [ref=e88]:
+      - link "Search" [ref=e89] [cursor=pointer]:
+        - /url: /search
+        - text: ⌕
+      - link "Favorites" [ref=e90] [cursor=pointer]:
+        - /url: /favorites
+        - text: ♡
+      - link "Shopping bag" [ref=e91] [cursor=pointer]:
+        - /url: /cart
+        - text: ♧
+  - main [ref=e92]:
+    - generic [ref=e93]:
+      - img "Tracksuit Set" [ref=e95]
+      - generic [ref=e96]:
+        - paragraph [ref=e97]:
+          - link "SHOP" [ref=e98] [cursor=pointer]:
+            - /url: /search
+          - text: / Tracksuit Set
+        - paragraph [ref=e99]: THE ANDAAZ EDIT
+        - heading "Tracksuit Set" [level=1] [ref=e100]
+        - paragraph [ref=e101]: Rs. 6,500
+        - paragraph [ref=e102]: An everyday look from the Andaaz collection. Product details and availability are shown for demonstration.
+        - generic [ref=e103]:
+          - text: SELECT SIZE
+          - generic [ref=e104]: Choose a size
+        - generic [ref=e105]:
+          - button "S" [ref=e106] [cursor=pointer]
+          - button "M" [ref=e107] [cursor=pointer]
+          - button "L" [ref=e108] [cursor=pointer]
+          - button "XL" [ref=e109] [cursor=pointer]
+        - button "SELECT A SIZE" [disabled] [ref=e110]
+        - button "♥ Saved to favorites" [pressed] [ref=e111] [cursor=pointer]
+        - generic [ref=e112]: Cash on delivery available at mock checkout.Shipping and product details are illustrative.
+    - generic [ref=e113]:
+      - link "CHAT ON WHATSAPP" [ref=e114] [cursor=pointer]:
+        - /url: https://wa.me/923113234290?text=Hello%2C%20I'm%20interested%20in%20Tracksuit%20Set.
+      - paragraph [ref=e115]: Opens WhatsApp with a draft message. Nothing is sent until you send it.
+  - contentinfo [ref=e116]:
+    - link "◢ ANDAAZ" [ref=e117] [cursor=pointer]:
+      - /url: /
+    - paragraph [ref=e118]: Everyday fashion made to match your lifestyle.
+    - link "Continue shopping" [ref=e119] [cursor=pointer]:
+      - /url: /search
+  - button "Open Next.js Dev Tools" [ref=e120] [cursor=pointer]:
+    - generic [ref=e123]:
+      - text: Compiling
+      - generic [ref=e124]:
+        - generic [ref=e125]: .
+        - generic [ref=e126]: .
+        - generic [ref=e127]: .
+  - alert [ref=e78]: Tracksuit Set

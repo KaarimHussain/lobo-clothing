@@ -1,0 +1,63 @@
+- generic [ref=e1]:
+  - generic [ref=e137]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e138]:
+    - navigation "Main navigation" [ref=e139]:
+      - link "HOME" [ref=e140] [cursor=pointer]:
+        - /url: /
+      - link "SHOP ALL" [ref=e141] [cursor=pointer]:
+        - /url: /search
+      - link "ABOUT" [ref=e142] [cursor=pointer]:
+        - /url: /#about
+    - link "◢ ANDAAZ" [ref=e143] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e144]: ◢
+      - text: ANDAAZ
+    - generic [ref=e145]:
+      - link "Search" [ref=e146] [cursor=pointer]:
+        - /url: /search
+        - text: ⌕
+      - link "Favorites" [ref=e147] [cursor=pointer]:
+        - /url: /favorites
+        - text: ♡
+      - link "Shopping bag" [ref=e148] [cursor=pointer]:
+        - /url: /cart
+        - text: ♧
+  - main [ref=e149]:
+    - generic [ref=e150]:
+      - img "Tracksuit Set" [ref=e152]
+      - generic [ref=e153]:
+        - paragraph [ref=e154]:
+          - link "SHOP" [ref=e155] [cursor=pointer]:
+            - /url: /search
+          - text: / Tracksuit Set
+        - paragraph [ref=e156]: THE ANDAAZ EDIT
+        - heading "Tracksuit Set" [level=1] [ref=e157]
+        - paragraph [ref=e158]: Rs. 6,500
+        - paragraph [ref=e159]: An everyday look from the Andaaz collection. Product details and availability are shown for demonstration.
+        - generic [ref=e160]:
+          - text: SELECT SIZE
+          - generic [ref=e161]: M
+        - generic [ref=e162]:
+          - button "S" [ref=e163] [cursor=pointer]
+          - button "M" [pressed] [ref=e164] [cursor=pointer]
+          - button "L" [ref=e165] [cursor=pointer]
+          - button "XL" [ref=e166] [cursor=pointer]
+        - button "ADD TO BAG" [active] [ref=e177] [cursor=pointer]
+        - status [ref=e178]:
+          - text: Added to your bag.
+          - link "View bag" [ref=e179] [cursor=pointer]:
+            - /url: /cart
+        - button "♥ Saved to favorites" [pressed] [ref=e168] [cursor=pointer]
+        - generic [ref=e169]: Cash on delivery available at mock checkout.Shipping and product details are illustrative.
+    - generic [ref=e170]:
+      - link "CHAT ON WHATSAPP" [ref=e171] [cursor=pointer]:
+        - /url: https://wa.me/923113234290?text=Hello%2C%20I'm%20interested%20in%20Tracksuit%20Set%20(size%20M).
+      - paragraph [ref=e172]: Opens WhatsApp with a draft message. Nothing is sent until you send it.
+  - contentinfo [ref=e173]:
+    - link "◢ ANDAAZ" [ref=e174] [cursor=pointer]:
+      - /url: /
+    - paragraph [ref=e175]: Everyday fashion made to match your lifestyle.
+    - link "Continue shopping" [ref=e176] [cursor=pointer]:
+      - /url: /search
+  - button "Open Next.js Dev Tools" [ref=e74] [cursor=pointer]
+  - alert [ref=e78]: Andaaz | Wear Your Confidence

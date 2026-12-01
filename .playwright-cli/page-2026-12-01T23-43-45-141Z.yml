@@ -1,0 +1,83 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e229]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e230]:
+    - navigation "Main navigation" [ref=e231]:
+      - link "HOME" [ref=e232] [cursor=pointer]:
+        - /url: /
+      - link "SHOP ALL" [ref=e233] [cursor=pointer]:
+        - /url: /search
+      - link "ABOUT" [ref=e234] [cursor=pointer]:
+        - /url: /#about
+    - link "◢ ANDAAZ" [ref=e235] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e236]: ◢
+      - text: ANDAAZ
+    - generic [ref=e237]:
+      - link "Search" [ref=e238] [cursor=pointer]:
+        - /url: /search
+        - text: ⌕
+      - link "Favorites" [ref=e239] [cursor=pointer]:
+        - /url: /favorites
+        - text: ♡
+      - link "Shopping bag" [ref=e240] [cursor=pointer]:
+        - /url: /cart
+        - text: ♧
+  - main [ref=e241]:
+    - generic [ref=e242]:
+      - paragraph [ref=e243]: ALMOST THERE
+      - heading "Checkout" [level=1] [ref=e244]
+      - text: Demo checkout — no order or payment will be processed.
+    - generic [ref=e245]:
+      - generic [ref=e246]:
+        - heading "Contact information" [level=2] [ref=e247]
+        - generic [ref=e248]:
+          - text: Full name
+          - textbox "Full name" [ref=e249]
+        - generic [ref=e250]:
+          - text: Phone number
+          - textbox "Phone number" [ref=e251]
+        - generic [ref=e252]:
+          - text: Email address (optional)
+          - textbox "Email address (optional)" [ref=e253]
+        - heading "Delivery address" [level=2] [ref=e254]
+        - generic [ref=e255]:
+          - text: Street address
+          - textbox "Street address" [ref=e256]
+        - generic [ref=e257]:
+          - generic [ref=e258]:
+            - text: City
+            - textbox "City" [ref=e259]
+          - generic [ref=e260]:
+            - text: Postal code (optional)
+            - textbox "Postal code (optional)" [ref=e261]
+        - heading "Payment method" [level=2] [ref=e262]
+        - generic [ref=e263]:
+          - strong [ref=e264]: ◉ Cash on delivery
+          - paragraph [ref=e265]: Demo only. No payment or order will be processed.
+        - button "PLACE DEMO ORDER" [ref=e266] [cursor=pointer]
+        - paragraph [ref=e267]: This checkout is for demonstration only. Your details are not submitted.
+      - complementary [ref=e268]:
+        - heading "Your order" [level=2] [ref=e269]
+        - generic [ref=e270]:
+          - generic [ref=e271]:
+            - text: Tracksuit Set
+            - generic [ref=e272]: Size M · Qty 1
+          - strong [ref=e273]: Rs. 6,500
+        - generic [ref=e274]:
+          - generic [ref=e275]: Estimated total
+          - strong [ref=e276]: Rs. 6,500
+        - paragraph [ref=e277]: Delivery charges are not included in this demo.
+        - link "Edit bag" [ref=e278] [cursor=pointer]:
+          - /url: /cart
+    - generic [ref=e279]:
+      - link "CHAT ON WHATSAPP" [ref=e280] [cursor=pointer]:
+        - /url: https://wa.me/923113234290?text=Hello%2C%20I'm%20interested%20in%20ordering%20via%20cash%20on%20delivery.%0ATracksuit%20Set%20%C2%B7%20Size%20M%20%C2%B7%20Qty%201%0AEstimated%20subtotal%3A%20Rs.%206%2C500
+      - paragraph [ref=e281]: Opens WhatsApp with a draft message. Nothing is sent until you send it.
+  - contentinfo [ref=e282]:
+    - link "◢ ANDAAZ" [ref=e283] [cursor=pointer]:
+      - /url: /
+    - paragraph [ref=e284]: Everyday fashion made to match your lifestyle.
+    - link "Continue shopping" [ref=e285] [cursor=pointer]:
+      - /url: /search
+  - button "Open Next.js Dev Tools" [ref=e74] [cursor=pointer]
+  - alert [ref=e78]: Shopping bag

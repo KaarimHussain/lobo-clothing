@@ -1,0 +1,39 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e229]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e230]:
+    - navigation "Main navigation" [ref=e231]:
+      - link "HOME" [ref=e232] [cursor=pointer]:
+        - /url: /
+      - link "SHOP ALL" [ref=e233] [cursor=pointer]:
+        - /url: /search
+      - link "ABOUT" [ref=e234] [cursor=pointer]:
+        - /url: /#about
+    - link "◢ ANDAAZ" [ref=e235] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e236]: ◢
+      - text: ANDAAZ
+    - generic [ref=e237]:
+      - link "Search" [ref=e238] [cursor=pointer]:
+        - /url: /search
+        - text: ⌕
+      - link "Favorites" [ref=e239] [cursor=pointer]:
+        - /url: /favorites
+        - text: ♡
+      - link "Shopping bag" [ref=e240] [cursor=pointer]:
+        - /url: /cart
+        - text: ♧
+  - main [ref=e241]:
+    - generic [ref=e286]:
+      - generic [ref=e287]: ✓
+      - heading "Demo order complete" [level=1] [ref=e288]
+      - paragraph [ref=e289]: This was a mock checkout. No order was placed, no payment was collected, and no message was sent.
+      - link "CONTINUE SHOPPING" [ref=e290] [cursor=pointer]:
+        - /url: /search
+  - contentinfo [ref=e282]:
+    - link "◢ ANDAAZ" [ref=e283] [cursor=pointer]:
+      - /url: /
+    - paragraph [ref=e284]: Everyday fashion made to match your lifestyle.
+    - link "Continue shopping" [ref=e285] [cursor=pointer]:
+      - /url: /search
+  - button "Open Next.js Dev Tools" [ref=e74] [cursor=pointer]
+  - alert [ref=e78]: Shopping bag
