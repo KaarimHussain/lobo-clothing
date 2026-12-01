@@ -1,0 +1,195 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e3]:
+    - navigation "Main navigation" [ref=e4]:
+      - link "WINTER 26-27" [ref=e5] [cursor=pointer]:
+        - /url: "#winter"
+      - link "MEN" [ref=e6] [cursor=pointer]:
+        - /url: "#winter"
+      - link "WOMEN" [ref=e7] [cursor=pointer]:
+        - /url: "#winter"
+      - link "KIDS" [ref=e8] [cursor=pointer]:
+        - /url: "#winter"
+      - link "LIFESTYLE" [ref=e9] [cursor=pointer]:
+        - /url: "#best"
+      - link "SALE" [ref=e10] [cursor=pointer]:
+        - /url: "#winter"
+    - link "◢ ANDAAZ" [ref=e11] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=e12]: ◢
+      - text: ANDAAZ
+    - generic [ref=e13]:
+      - link "Explore products" [ref=e14] [cursor=pointer]:
+        - /url: "#winter"
+        - text: ⌕
+      - link "Explore favorites" [ref=e15] [cursor=pointer]:
+        - /url: "#best"
+        - text: ♡
+      - link "Explore collection" [ref=e16] [cursor=pointer]:
+        - /url: "#winter"
+        - text: ♧
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - img "Models wearing the Andaaz collection with bracelets in the foreground" [ref=e19]
+      - generic [ref=e20]:
+        - heading "WEAR YOUR CONFIDENCE." [level=1] [ref=e21]: WEAR YOURCONFIDENCE.
+        - paragraph [ref=e22]: Everyday fashion madeto match your lifestyle.
+    - region "Winter collections" [ref=e23]:
+      - link "NEW WINTER RANGE 2026-27 Men's Winter Tracksuits, track jackets & fleece hoodies SHOP MEN" [ref=e24] [cursor=pointer]:
+        - /url: "#winter"
+        - generic [ref=e25]:
+          - text: NEW WINTER RANGE 2026-27
+          - heading "Men's Winter" [level=2] [ref=e26]
+          - paragraph [ref=e27]: Tracksuits, track jackets & fleece hoodies
+          - generic [ref=e28]: SHOP MEN
+      - link "NEW WINTER RANGE 2026-27 Women's Winter Jackets, zip hoodies & compression layers SHOP WOMEN" [ref=e29] [cursor=pointer]:
+        - /url: "#winter"
+        - generic [ref=e30]:
+          - text: NEW WINTER RANGE 2026-27
+          - heading "Women's Winter" [level=2] [ref=e31]
+          - paragraph [ref=e32]: Jackets, zip hoodies & compression layers
+          - generic [ref=e33]: SHOP WOMEN
+    - generic [ref=e34]:
+      - heading "New Winter Range 2026-27" [level=2] [ref=e35]
+      - paragraph [ref=e36]: Fresh tracksuits, jackets, hoodies and compression layers for men and women.
+      - generic [ref=e37]:
+        - button "Men's New Winter" [pressed] [ref=e38] [cursor=pointer]
+        - button "Women's New Winter" [ref=e39] [cursor=pointer]
+      - generic [ref=e40]:
+        - article [ref=e41]:
+          - heading "Tracksuit Set" [level=3] [ref=e42]
+          - paragraph [ref=e43]: Rs.6,500
+        - article [ref=e45]:
+          - heading "Track Black/Grey" [level=3] [ref=e46]
+          - paragraph [ref=e47]: Rs.5,500
+        - article [ref=e49]:
+          - heading "Core Blue/Black" [level=3] [ref=e50]
+          - paragraph [ref=e51]: Rs.5,500
+        - article [ref=e53]:
+          - heading "ProLine - Men" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Rs.6,200
+        - article [ref=e57]:
+          - heading "SprintLine - Men" [level=3] [ref=e58]
+          - paragraph [ref=e59]: Rs.5,500
+      - link "View all" [ref=e61] [cursor=pointer]:
+        - /url: "#best"
+    - generic [ref=e62]:
+      - heading "Shop Best Sellers" [level=2] [ref=e63]
+      - generic [ref=e64]:
+        - link [ref=e65] [cursor=pointer]:
+          - /url: "#accessories"
+          - generic [ref=e66]:
+            - heading "Tracksuits" [level=3] [ref=e67]
+            - text: Shop Now
+        - link [ref=e68] [cursor=pointer]:
+          - /url: "#accessories"
+          - generic [ref=e69]:
+            - heading "Full Sleeve T-Shirts" [level=3] [ref=e70]
+            - text: Shop Now
+        - link [ref=e71] [cursor=pointer]:
+          - /url: "#accessories"
+          - generic [ref=e72]:
+            - heading "Tank Tops" [level=3] [ref=e73]
+            - text: Shop Now
+        - link [ref=e74] [cursor=pointer]:
+          - /url: "#accessories"
+          - generic [ref=e75]:
+            - heading "T-Shirts" [level=3] [ref=e76]
+            - text: Shop Now
+    - generic [ref=e77]: LOVED BY OVER 75,000 CUSTOMERS ★★★★★ Hassle Free Returns & Exchanges ★★★★★ LOVED BY OVER 75,000 CUSTOMERS ★★★★★ Hassle Free Returns & Exchanges
+    - generic [ref=e78]:
+      - article [ref=e79]:
+        - heading "The Infinity Band, Leather Bracelet For Men" [level=3] [ref=e80]
+      - article [ref=e81]:
+        - 'heading "Silver Curb Link Bracelet For Men: 10mm Stainless Steel" [level=3] [ref=e82]'
+      - article [ref=e83]:
+        - heading "Smooth Wrap Red Leather Bracelet" [level=3] [ref=e84]
+    - generic [ref=e85]:
+      - paragraph [ref=e86]: "Andaaz: Premium men's fashion featuring stylish T-shirts, trousers, and bracelets. Discover modern designs, quality craftsmanship, and everyday comfort at affordable prices across Pakistan."
+      - generic [ref=e87]:
+        - generic [ref=e88]: ◢
+        - text: ANDAAZ
+      - generic [ref=e89]:
+        - img "Activewear collection" [ref=e90]
+        - generic [ref=e91]:
+          - heading "ABOUT US" [level=2] [ref=e92]
+          - paragraph [ref=e93]: ANDAAZ IS A PAKISTANI MEN'S FASHION BRAND CREATED FOR THOSE WHO VALUE STYLE, COMFORT, AND INDIVIDUALITY. WE BELIEVE GREAT STYLE STARTS WITH CONFIDENCE, WHICH IS WHY WE FOCUS ON MODERN, VERSATILE FASHION THAT FITS EFFORTLESSLY INTO EVERYDAY LIFE.
+          - paragraph [ref=e94]: OUR COLLECTION INCLUDES STYLISH T-SHIRTS, COMFORTABLE TROUSERS, AND PREMIUM MEN'S BRACELETS, THOUGHTFULLY SELECTED TO COMPLEMENT YOUR PERSONAL STYLE.
+          - paragraph [ref=e95]: AT ANDAAZ, IT'S NOT JUST ABOUT WHAT YOU WEAR. IT'S ABOUT HOW YOU CARRY YOURSELF. YOUR STYLE. YOUR ANDAAZ.
+          - link "LEARN MORE" [ref=e96] [cursor=pointer]:
+            - /url: "#top"
+    - generic [ref=e97]:
+      - link "Train Hard, Look Sharp SHOP NOW" [ref=e98] [cursor=pointer]:
+        - /url: "#winter"
+        - generic [ref=e99]:
+          - heading "Train Hard, Look Sharp" [level=2] [ref=e100]
+          - generic [ref=e101]: SHOP NOW
+      - link "Move With Confidence SHOP NOW" [ref=e102] [cursor=pointer]:
+        - /url: "#winter"
+        - generic [ref=e103]:
+          - heading "Move With Confidence" [level=2] [ref=e104]
+          - generic [ref=e105]: SHOP NOW
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - text: ♧
+        - heading "Free Shipping" [level=3] [ref=e108]
+        - paragraph [ref=e109]: on orders above Rs 5,000
+      - generic [ref=e110]:
+        - text: ◇
+        - heading "Hassle Free Returns & Exchanges" [level=3] [ref=e111]
+        - paragraph [ref=e112]: within 14 days of delivery
+      - generic [ref=e113]:
+        - text: ◷
+        - heading "Fast Delivery" [level=3] [ref=e114]
+        - paragraph [ref=e115]: 3 to 4 working days after dispatch
+    - region "Customer reviews" [ref=e116]:
+      - article [ref=e117]:
+        - generic "5 out of 5 stars" [ref=e118]: ★★★★★ 5.0 rating
+        - blockquote [ref=e119]: “I ordered a T-shirt, trousers, and a bracelet from Andaaz, and I’m really happy with the quality. The fabric feels comfortable, the fitting is perfect, and the bracelet adds a nice touch to my everyday style.”
+        - strong [ref=e120]: Hamza Ahmed
+        - generic [ref=e121]: Verified Customer | Karachi, Pakistan
+      - article [ref=e122]:
+        - generic "5 out of 5 stars" [ref=e123]: ★★★★★ 5.0 rating
+        - blockquote [ref=e124]: “I ordered a tracksuit and bracelet from Andaaz, and both exceeded my expectations. The fabric is comfortable, the fitting is great, and the bracelet looks even better in person.”
+        - strong [ref=e125]: Suhana Hassan
+        - generic [ref=e126]: Verified Customer | Karachi, Pakistan
+      - article [ref=e127]:
+        - generic "5 out of 5 stars" [ref=e128]: ★★★★★ 5.0 rating
+        - blockquote [ref=e129]: “What I really like about Andaaz is how simple and stylish their collection is. The fit is just right, the material feels great, and everything looks exactly as advertised.”
+        - strong [ref=e130]: Suhana Hassan
+        - generic [ref=e131]: Verified Customer | Karachi, Pakistan
+  - contentinfo [ref=e132]:
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - link "◢ ANDAAZ" [ref=e135] [cursor=pointer]:
+          - /url: "#top"
+          - text: ◢ANDAAZ
+        - paragraph [ref=e136]: Everyday fashion made to match your lifestyle.
+      - generic [ref=e137]:
+        - heading "EXPLORE" [level=3] [ref=e138]
+        - link "New winter range" [ref=e139] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Best sellers" [ref=e140] [cursor=pointer]:
+          - /url: "#best"
+        - link "Accessories" [ref=e141] [cursor=pointer]:
+          - /url: "#accessories"
+        - link "Our story" [ref=e142] [cursor=pointer]:
+          - /url: "#about"
+      - generic [ref=e143]:
+        - heading "COLLECTIONS" [level=3] [ref=e144]
+        - link "Men" [ref=e145] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Women" [ref=e146] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Lifestyle" [ref=e147] [cursor=pointer]:
+          - /url: "#best"
+      - generic [ref=e148]:
+        - paragraph [ref=e149]: STAY IN THE KNOW
+        - heading "Let’s get in touch." [level=2] [ref=e150]
+        - paragraph [ref=e151]: News, collections and inspiration from Andaaz.
+        - paragraph [ref=e152]: Newsletter sign-up coming soon.
+    - generic [ref=e153]:
+      - generic [ref=e154]: © ANDAAZ 2026
+      - link "BACK TO TOP ↑" [ref=e155] [cursor=pointer]:
+        - /url: "#top"
+  - button "Open Next.js Dev Tools" [ref=e161] [cursor=pointer]

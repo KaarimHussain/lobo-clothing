@@ -1,0 +1,38 @@
+body { font-family: var(--font-inter), Arial, sans-serif !important; -webkit-font-smoothing: antialiased; }
+.hero-live{position:relative;overflow:hidden}.hero-live img{width:100%;display:block}.hero-copy{position:absolute;left:4.2%;top:11%;color:#050505}.hero-copy h1{font-size:clamp(28px,5.1vw,78px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:0}.hero-copy p{font-size:clamp(14px,1.65vw,25px);line-height:1.25;color:white;margin:.5em 0 0}.image-card{position:relative;display:block;overflow:hidden;background:#303335;color:white}.image-card img{position:absolute;left:0;top:0;width:100%;max-width:none;transform-origin:top center}.collection-live{aspect-ratio:1;border-radius:12px}.collection-live img{transform:scale(1.32)}.image-card::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.62));pointer-events:none}.card-copy{position:absolute;z-index:1;bottom:7%;left:5%;right:5%;text-align:center}.card-copy small{font-size:clamp(9px,.7vw,12px);font-weight:600;letter-spacing:.12em}.card-copy h2{font-size:clamp(23px,2vw,34px);font-weight:500;margin:12px 0}.card-copy p{font-size:clamp(12px,.85vw,15px);margin:0 0 14px}.pill{display:inline-block;border-radius:40px;background:white;color:#111;font-size:12px;padding:12px 23px}.category-live{aspect-ratio:2/3}.category-live img{transform:scale(1.28)}.category-copy{position:absolute;z-index:1;bottom:7%;left:7%;text-align:left}.category-copy h3{font-size:clamp(16px,1.35vw,22px);font-weight:500;margin:0 0 10px}.category-copy span{font-size:13px;text-decoration:underline;text-underline-offset:3px}.gym-live{aspect-ratio:1.5;border-radius:12px}.gym-live img{transform:scale(1.65)}.gym-live .card-copy{bottom:12%}.reviews-live{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:70px 4%;background:#fff}.reviews-live article{background:#111;color:#fff;border-radius:10px;padding:28px;min-height:240px;display:flex;flex-direction:column;align-items:flex-start}.stars{color:#fff;letter-spacing:.12em}.stars span{font-size:12px;letter-spacing:0;color:#b9c3d3}.reviews-live blockquote{font-size:14px;line-height:1.6;margin:20px 0;flex:1}.reviews-live strong{font-size:14px}.reviews-live small{font-size:11px;color:#b9c3d3;margin-top:5px}.site-footer{background:#f2f2f0;padding:70px 5% 25px}.footer-main{max-width:1440px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1fr 1.6fr;gap:40px}.footer-mark{display:inline-block;font-size:38px;line-height:.7}.footer-mark b{font-size:14px;letter-spacing:.2em}.footer-brand p,.footer-news>p{font-size:14px;line-height:1.6;color:#666;max-width:260px}.footer-column h3,.footer-kicker{font-size:11px!important;letter-spacing:.12em;font-weight:700;color:#111!important;margin:0 0 24px}.footer-column a{display:block;font-size:14px;color:#555;margin:0 0 15px}.footer-column a:hover{text-decoration:underline}.footer-news h2{font-size:29px;font-weight:500;letter-spacing:-.03em;margin:0 0 12px}.newsletter-note{border-top:1px solid #aaa;padding-top:16px;margin-top:24px}.footer-bottom{max-width:1440px;margin:65px auto 0;padding-top:22px;border-top:1px solid #d0d0cd;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em}
+.winter h2{font-size:30px;font-weight:700;margin:0 0 20px}
+.hero-copy h1{font-size:clamp(28px,4.3vw,66px)}
+.gym-live img{top:-16%}
+button, input { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid #315f63; outline-offset: 4px; }
+header nav a { padding: 12px 0; }
+.tabs button { min-height: 44px; }
+.products h3, .footer-grid a { line-height: 1.4; }
+.winter > p, .intro, .newsletter p { line-height: 1.6; }
+.about-content p { line-height: 1.65; margin: 0 0 10px; }
+.footer-grid a:hover, .about-content a:hover { text-decoration: underline; }
+.collections a, .best-grid a, .gym a { transition: opacity .2s ease; }
+.collections a:hover, .best-grid a:hover, .gym a:hover { opacity: .9; }
+.black-button:hover { background: #333; }
+.reviews { overflow-x: auto; }
+.reviews img { min-width: 960px; }
+@media (max-width: 700px) {
+  .hero.hero-live img{width:100%;height:390px;object-fit:cover;object-position:42% center}.hero-copy{left:5%;top:9%}.hero-copy h1{font-size:32px}.hero-copy p{font-size:14px}.collection-live{aspect-ratio:1}.gym-live{aspect-ratio:1.5}.reviews-live{grid-template-columns:1fr;padding:35px 5%;gap:12px}.reviews-live article{min-height:0}.footer-main{grid-template-columns:1fr 1fr;gap:30px}.footer-brand,.footer-news{grid-column:1/-1}.footer-bottom{margin-top:40px}.site-footer{padding:50px 5% 25px}.winter h2{font-size:24px}
+  .hero { overflow: hidden; }
+  .hero img { width: 150%; max-width: none; }
+  .collections { grid-template-columns: 1fr; gap: 14px; }
+  .gym { grid-template-columns: 1fr; gap: 14px; }
+  .accessories { grid-template-columns: 1fr; gap: 24px; padding: 0 5%; }
+  .accessories h3 { font-size: 15px; margin: 12px auto 0; }
+  .reviews img { min-width: 1500px; }
+  .products h3, .products p { font-size: 14px; }
+  .tabs { gap: 20px; }
+  .benefits { grid-template-columns: 1fr; gap: 20px; }
+  .benefits > div + div { border-left: 0; border-top: 1px solid #ddd; padding-top: 20px; }
+  .benefits h3 { font-size: 17px; }
+  .benefits p { font-size: 12px; }
+  .footer-grid a { font-size: 14px; padding: 3px 0; }
+  .footer-grid h4 { font-size: 13px; }
+  .about-content p { font-size: 14px; }
+  .icons a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 44px; }
+}

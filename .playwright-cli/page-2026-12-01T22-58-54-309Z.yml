@@ -1,0 +1,187 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: FREE SHIPPING ON ORDERS ABOVE RS 5,000
+  - banner [ref=e3]:
+    - navigation [ref=e4]:
+      - link "WINTER 26-27" [ref=e5] [cursor=pointer]:
+        - /url: "#winter"
+      - link "MEN" [ref=e6] [cursor=pointer]:
+        - /url: "#winter"
+      - link "WOMEN" [ref=e7] [cursor=pointer]:
+        - /url: "#winter"
+      - link "KIDS" [ref=e8] [cursor=pointer]:
+        - /url: "#winter"
+      - link "LIFESTYLE" [ref=e9] [cursor=pointer]:
+        - /url: "#best"
+      - link "SALE" [ref=e10] [cursor=pointer]:
+        - /url: "#winter"
+    - link "◢ ANDAAZ" [ref=e11] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=e12]: ◢
+      - text: ANDAAZ
+    - generic [ref=e13]:
+      - link "Explore products" [ref=e14] [cursor=pointer]:
+        - /url: "#winter"
+        - text: ⌕
+      - link "Explore favorites" [ref=e15] [cursor=pointer]:
+        - /url: "#best"
+        - text: ♡
+      - link "Explore collection" [ref=e16] [cursor=pointer]:
+        - /url: "#winter"
+        - text: ♧
+  - main [ref=e17]:
+    - img "Wear your confidence. Everyday fashion made to match your lifestyle." [ref=e19]
+    - region "Winter collections" [ref=e20]:
+      - link [ref=e21] [cursor=pointer]:
+        - /url: "#winter"
+        - 'img "Men''s Winter: shop men" [ref=e22]'
+      - link [ref=e23] [cursor=pointer]:
+        - /url: "#winter"
+        - 'img "Women''s Winter: shop women" [ref=e24]'
+    - generic [ref=e25]:
+      - heading "New Winter Range 2026-27" [level=1] [ref=e26]
+      - paragraph [ref=e27]: Fresh tracksuits, jackets, hoodies and compression layers for men and women.
+      - generic [ref=e28]:
+        - button "Men's New Winter" [ref=e29] [cursor=pointer]
+        - button "Women's New Winter" [ref=e30] [cursor=pointer]
+      - generic [ref=e31]:
+        - article [ref=e32]:
+          - heading "Tracksuit Set" [level=3] [ref=e33]
+          - paragraph [ref=e34]: Rs.6,500
+        - article [ref=e36]:
+          - heading "Track Black/Grey" [level=3] [ref=e37]
+          - paragraph [ref=e38]: Rs.5,500
+        - article [ref=e40]:
+          - heading "Core Blue/Black" [level=3] [ref=e41]
+          - paragraph [ref=e42]: Rs.5,500
+        - article [ref=e44]:
+          - heading "ProLine - Men" [level=3] [ref=e45]
+          - paragraph [ref=e46]: Rs.6,200
+        - article [ref=e48]:
+          - heading "SprintLine - Men" [level=3] [ref=e49]
+          - paragraph [ref=e50]: Rs.5,500
+      - link "View all" [ref=e52] [cursor=pointer]:
+        - /url: "#best"
+    - generic [ref=e53]:
+      - heading "Shop Best Sellers" [level=2] [ref=e54]
+      - generic [ref=e55]:
+        - link [ref=e56] [cursor=pointer]:
+          - /url: "#accessories"
+          - img "Tracksuits" [ref=e57]
+        - link [ref=e58] [cursor=pointer]:
+          - /url: "#accessories"
+          - img "Full Sleeve T-Shirts" [ref=e59]
+        - link [ref=e60] [cursor=pointer]:
+          - /url: "#accessories"
+          - img "Tank Tops" [ref=e61]
+        - link [ref=e62] [cursor=pointer]:
+          - /url: "#accessories"
+          - img "T-Shirts" [ref=e63]
+    - generic [ref=e64]: LOVED BY OVER 75,000 CUSTOMERS ★★★★★ Hassle Free Returns & Exchanges ★★★★★ LOVED BY OVER 75,000 CUSTOMERS ★★★★★ Hassle Free Returns & Exchanges
+    - generic [ref=e65]:
+      - article [ref=e66]:
+        - heading "The Infinity Band, Leather Bracelet For Men" [level=3] [ref=e67]
+      - article [ref=e68]:
+        - 'heading "Silver Curb Link Bracelet For Men: 10mm Stainless Steel" [level=3] [ref=e69]'
+      - article [ref=e70]:
+        - heading "Smooth Wrap Red Leather Bracelet" [level=3] [ref=e71]
+    - generic [ref=e72]:
+      - paragraph [ref=e73]: "Andaaz: Premium men's fashion featuring stylish T-shirts, trousers, and bracelets. Discover modern designs, quality craftsmanship, and everyday comfort at affordable prices across Pakistan."
+      - generic [ref=e74]:
+        - generic [ref=e75]: ◢
+        - text: ANDAAZ
+      - generic [ref=e76]:
+        - img "Activewear collection" [ref=e77]
+        - generic [ref=e78]:
+          - heading "ABOUT US" [level=2] [ref=e79]
+          - paragraph [ref=e80]: ANDAAZ IS A PAKISTANI MEN'S FASHION BRAND CREATED FOR THOSE WHO VALUE STYLE, COMFORT, AND INDIVIDUALITY. WE BELIEVE GREAT STYLE STARTS WITH CONFIDENCE, WHICH IS WHY WE FOCUS ON MODERN, VERSATILE FASHION THAT FITS EFFORTLESSLY INTO EVERYDAY LIFE.
+          - paragraph [ref=e81]: OUR COLLECTION INCLUDES STYLISH T-SHIRTS, COMFORTABLE TROUSERS, AND PREMIUM MEN'S BRACELETS, THOUGHTFULLY SELECTED TO COMPLEMENT YOUR PERSONAL STYLE. FROM CASUAL ESSENTIALS TO STATEMENT ACCESSORIES, ANDAAZ BRINGS TOGETHER QUALITY, SIMPLICITY, AND CONTEMPORARY DESIGN.
+          - paragraph [ref=e82]: AT ANDAAZ, IT'S NOT JUST ABOUT WHAT YOU WEAR. IT'S ABOUT HOW YOU CARRY YOURSELF. YOUR STYLE. YOUR ANDAAZ.
+          - link "LEARN MORE" [ref=e83] [cursor=pointer]:
+            - /url: "#top"
+    - generic [ref=e84]:
+      - link [ref=e85] [cursor=pointer]:
+        - /url: "#winter"
+        - img "Train Hard, Look Sharp. Shop now" [ref=e86]
+      - link [ref=e87] [cursor=pointer]:
+        - /url: "#winter"
+        - img "Move With Confidence. Shop now" [ref=e88]
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - text: ♧
+        - heading "Free Shipping" [level=3] [ref=e91]
+        - paragraph [ref=e92]: on orders above Rs 5,000
+      - generic [ref=e93]:
+        - text: ◇
+        - heading "Hassle Free Returns & Exchanges" [level=3] [ref=e94]
+        - paragraph [ref=e95]: within 14 days of delivery
+      - generic [ref=e96]:
+        - text: ◷
+        - heading "Fast Delivery" [level=3] [ref=e97]
+        - paragraph [ref=e98]: 3 to 4 working days after dispatch
+    - region "Customer reviews" [ref=e99]:
+      - img "Customer review cards" [ref=e100]
+  - contentinfo [ref=e101]:
+    - generic [ref=e102]:
+      - generic [ref=e103]:
+        - heading "Shop" [level=4] [ref=e104]
+        - link "Men" [ref=e105] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Women" [ref=e106] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Kids" [ref=e107] [cursor=pointer]:
+          - /url: "#winter"
+        - link "New In" [ref=e108] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Bracelets" [ref=e109] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Tracksuits" [ref=e110] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Modestwear" [ref=e111] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Lifestyle" [ref=e112] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Winter Collection" [ref=e113] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Sale" [ref=e114] [cursor=pointer]:
+          - /url: "#winter"
+      - generic [ref=e115]:
+        - heading "Help" [level=4] [ref=e116]
+        - link "Track Your Order" [ref=e117] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Shipping & Delivery" [ref=e118] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Returns & Exchanges" [ref=e119] [cursor=pointer]:
+          - /url: "#winter"
+        - link "FAQs" [ref=e120] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Contact Us" [ref=e121] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Store Locator" [ref=e122] [cursor=pointer]:
+          - /url: "#winter"
+      - generic [ref=e123]:
+        - heading "Company" [level=4] [ref=e124]
+        - link "About Us" [ref=e125] [cursor=pointer]:
+          - /url: "#about"
+        - link "Blog" [ref=e126] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Customer Reviews" [ref=e127] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Wholesale (B2B)" [ref=e128] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Privacy Policy" [ref=e129] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Refund Policy" [ref=e130] [cursor=pointer]:
+          - /url: "#winter"
+        - link "Terms of Service" [ref=e131] [cursor=pointer]:
+          - /url: "#winter"
+      - generic [ref=e132]:
+        - heading "Follow us" [level=4] [ref=e133]
+        - generic [ref=e134]: ● ◎ ▶
+      - generic [ref=e135]:
+        - heading "Let’s get in touch" [level=2] [ref=e136]
+        - paragraph [ref=e137]: Sign up for our newsletter, updates and support.
+        - generic [ref=e138]:
+          - text: Enter your email
+          - generic [ref=e139]: ›
+    - paragraph [ref=e140]: © ANDAAZ 2026
+  - button "Open Next.js Dev Tools" [ref=e146] [cursor=pointer]
