@@ -1,4 +1,5 @@
-export type Category = 'men' | 'women';
+/** 'unisex' products show under both Men and Women. */
+export type Category = 'men' | 'women' | 'unisex';
 
 export type Product = {
   id: string;
@@ -31,6 +32,35 @@ const jeansImages = (colour: string) => [
   { src: `/images/wide-leg-jeans-${colour}-model.jpg`, label: 'On model' },
 ];
 
+const hoodieCopy =
+  'A unisex pullover hoodie with a relaxed fit, a hood with drawcords, a front kangaroo pocket, ribbed cuffs and hem, and a small LOBO label on the chest. Made for him and her.';
+
+const hoodieImages = (colour: string) => [
+  { src: `/images/hoodie-${colour}-front.jpg`, label: 'Front' },
+  { src: `/images/hoodie-${colour}-back.jpg`, label: 'Back' },
+  { src: `/images/hoodie-${colour}-him.jpg`, label: 'On him' },
+  { src: `/images/hoodie-${colour}-her.jpg`, label: 'On her' },
+];
+
+const hoodie = (colour: string, name: string, swatch: string): Product => ({
+  id: `hoodie-${colour}`, name: `Unisex Hoodie — ${name}`, price: 1650, image: `/images/hoodie-${colour}-front.jpg`, images: hoodieImages(colour),
+  color: name, swatch, category: 'unisex', type: 'Hoodies', isNew: true, inStock: true, description: hoodieCopy,
+});
+
+const trackCopy =
+  'Unisex wide-leg track pants with two white stripes down each side, an elastic waistband with a white drawcord and side pockets. A relaxed, full-length fit for him and her.';
+
+const trackPants = (colour: string, name: string, swatch: string): Product => ({
+  id: `track-pants-${colour}`, name: `Striped Track Pants — ${name}`, price: 1600, image: `/images/track-pants-${colour}-front.jpg`,
+  images: [
+    { src: `/images/track-pants-${colour}-front.jpg`, label: 'Front' },
+    { src: `/images/track-pants-${colour}-back.jpg`, label: 'Back' },
+    { src: `/images/track-pants-${colour}-him.jpg`, label: 'On him' },
+    { src: `/images/track-pants-${colour}-her.jpg`, label: 'On her' },
+  ],
+  color: `${name} / White stripes`, swatch, category: 'unisex', type: 'Trousers', isNew: true, inStock: true, description: trackCopy,
+});
+
 const varsityImages = (colour: string) => [
   { src: `/images/varsity-${colour}-front.jpg`, label: 'Front' },
   { src: `/images/varsity-${colour}-back.jpg`, label: 'Back' },
@@ -54,6 +84,12 @@ export const catalog: Product[] = [
   },
   { id: 'wide-leg-jeans-black', name: 'Wide-Leg Jeans — Black', price: 2199, compareAt: 2932, image: '/images/wide-leg-jeans-black-front.jpg', images: jeansImages('black'), color: 'Black', swatch: '#1a1a1a', category: 'women', type: 'Jeans', isNew: true, inStock: true, description: jeansCopy },
   { id: 'wide-leg-jeans-light-blue', name: 'Wide-Leg Jeans — Light Blue', price: 2199, compareAt: 2932, image: '/images/wide-leg-jeans-light-blue-front.jpg', images: jeansImages('light-blue'), color: 'Light Blue', swatch: '#9fbad6', category: 'women', type: 'Jeans', isNew: true, inStock: true, description: jeansCopy },
+  trackPants('black', 'Black', '#141414'),
+  trackPants('navy', 'Navy', '#1b2444'),
+  hoodie('black', 'Black', '#161616'),
+  hoodie('forest-green', 'Forest Green', '#1f4f2c'),
+  hoodie('navy', 'Navy', '#1c2747'),
+  hoodie('maroon', 'Maroon', '#7a1626'),
 ];
 
 export const filters = [
@@ -62,6 +98,7 @@ export const filters = [
   { key: 'jackets', label: 'Jackets' },
   { key: 'trousers', label: 'Trousers' },
   { key: 'jeans', label: 'Jeans' },
+  { key: 'hoodies', label: 'Hoodies' },
   { key: 'men', label: 'Men' },
   { key: 'women', label: 'Women' },
 ] as const;
@@ -73,7 +110,8 @@ export function matchesFilter(product: Product, filter: string) {
   if (filter === 'jackets') return product.type === 'Varsity Jackets';
   if (filter === 'trousers') return product.type === 'Trousers';
   if (filter === 'jeans') return product.type === 'Jeans';
-  if (filter === 'men' || filter === 'women') return product.category === filter;
+  if (filter === 'hoodies') return product.type === 'Hoodies';
+  if (filter === 'men' || filter === 'women') return product.category === filter || product.category === 'unisex';
   return true;
 }
 

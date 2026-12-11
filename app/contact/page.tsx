@@ -40,6 +40,11 @@ export default function ContactPage() {
         <a className="contact-whatsapp" href={chat('Hello LOBO, I have a question.')} target="_blank" rel="noopener noreferrer">Start a chat</a>
       </div>
 
+      <div className="contact-ways">
+        <a href="tel:+923113234290" data-reveal><span>Call us</span><strong>+92 311 3234290</strong></a>
+        <a href="mailto:info@loboclothing.com" data-reveal style={{ '--i': 1 } as React.CSSProperties}><span>Email us</span><strong>info@loboclothing.com</strong></a>
+      </div>
+
       <div className="contact-topics">
         {topics.map((t, i) => (
           <a key={t.title} href={chat(t.message)} target="_blank" rel="noopener noreferrer" data-reveal style={{ '--i': i } as React.CSSProperties}>

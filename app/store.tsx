@@ -171,7 +171,7 @@ export default function Store({ view, id }: { view: Exclude<View, 'search'>; id?
         <div className="product-detail">
           <Gallery key={product.id} product={product} />
           <div className="detail-info">
-            <p className="breadcrumb"><Link href="/search">Shop</Link> <span aria-hidden="true">/</span> <Link href={product.type === 'Varsity Jackets' ? '/search?c=jackets' : product.type === 'Trousers' ? '/search?c=trousers' : product.type === 'Jeans' ? '/search?c=jeans' : `/search?c=${product.category}`}>{product.type}</Link></p>
+            <p className="breadcrumb"><Link href="/search">Shop</Link> <span aria-hidden="true">/</span> <Link href={product.type === 'Varsity Jackets' ? '/search?c=jackets' : product.type === 'Trousers' ? '/search?c=trousers' : product.type === 'Jeans' ? '/search?c=jeans' : product.type === 'Hoodies' ? '/search?c=hoodies' : `/search?c=${product.category}`}>{product.type}</Link></p>
             <h1>{product.name}</h1>
             <div className="price-row"><p className="detail-price"><Price product={product} />{discountPercent(product) > 0 && <span className="save">Save {money(product.compareAt! - product.price)} ({discountPercent(product)}% off)</span>}</p>{product.inStock && <span className="stock"><i />In stock</span>}</div>
             <p className="detail-description">{product.description}</p>

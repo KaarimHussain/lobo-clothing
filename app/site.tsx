@@ -147,6 +147,7 @@ export function SiteFooter() {
           <Link href="/search?c=jackets">Varsity jackets</Link>
           <Link href="/search?c=trousers">Trousers</Link>
           <Link href="/search?c=jeans">Women’s jeans</Link>
+          <Link href="/search?c=hoodies">Unisex hoodies</Link>
           <Link href="/search?c=men">Men</Link>
           <Link href="/search?c=women">Women</Link>
         </div>
@@ -162,7 +163,7 @@ export function SiteFooter() {
           <p className="kicker">Stay in the know</p>
           <h2>Let’s get in touch.</h2>
           <p>News, new drops and inspiration from LOBO.</p>
-          <p className="newsletter-note">Newsletter sign-up coming soon.</p>
+          <p className="footer-contact"><a href="tel:+923113234290">+92 311 3234290</a><a href="mailto:info@loboclothing.com">info@loboclothing.com</a></p>
         </div>
       </div>
       <div className="footer-bottom">
@@ -177,12 +178,22 @@ export function SiteFooter() {
 
 export function MotionRoot() {
   useEffect(() => {
+    // Reveal with element.animate() instead of adding a class or attribute: React would
+    // flag those as hydration mismatches on streamed (Suspense) content.
+    const seen = new WeakSet<Element>();
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reveal = (el: HTMLElement) => {
+      const delay = (Number(getComputedStyle(el).getPropertyValue('--i')) || 0) * 90;
+      const ease = 'cubic-bezier(.16, 1, .3, 1)';
+      el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: reduce ? 0 : 900, delay: reduce ? 0 : delay, easing: ease, fill: 'both' });
+      if (!reduce) el.animate([{ transform: 'translateY(28px)' }, { transform: 'none' }], { duration: 1000, delay, easing: ease, fill: 'backwards' });
+    };
     const io = new IntersectionObserver(entries => {
       for (const entry of entries) {
-        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+        if (entry.isIntersecting) { reveal(entry.target as HTMLElement); io.unobserve(entry.target); }
       }
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    const scan = () => document.querySelectorAll('[data-reveal]:not(.is-visible)').forEach(el => io.observe(el));
+    const scan = () => document.querySelectorAll('[data-reveal]').forEach(el => { if (!seen.has(el)) { seen.add(el); io.observe(el); } });
     scan();
     const mo = new MutationObserver(scan);
     mo.observe(document.body, { childList: true, subtree: true });

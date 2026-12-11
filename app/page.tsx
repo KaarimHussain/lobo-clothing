@@ -12,7 +12,7 @@ const delay = (i: number) => ({ '--i': i }) as React.CSSProperties;
 
 export default function Home() {
   const [tab, setTab] = useState<'men' | 'women'>('men');
-  const range = catalog.filter(p => p.category === tab).slice(0, 8);
+  const range = catalog.filter(p => p.category === tab || p.category === 'unisex').slice(0, 8);
 
   return <>
     <section className="hero" aria-label="LOBO Clothing">
@@ -49,8 +49,8 @@ export default function Home() {
 
     <section className="collections" aria-label="Collections">
       {[
-        { name: 'Men', image: '/images/collection-men.jpg', copy: 'Varsity jackets & flame-print trousers', href: '/search?c=men' },
-        { name: 'Women', image: '/images/collection-women.jpg', copy: 'Wide-leg jeans in black & light blue', href: '/search?c=women' },
+        { name: 'Men', image: '/images/collection-men.jpg', copy: 'Varsity jackets, hoodies & trousers', href: '/search?c=men' },
+        { name: 'Women', image: '/images/collection-women.jpg', copy: 'Wide-leg jeans, hoodies & track pants', href: '/search?c=women' },
       ].map((c, i) => (
         <Link className="image-card collection-card" href={c.href} key={c.name} data-reveal style={delay(i)}>
           <div className="media"><img src={c.image} alt="" width={1448} height={1086} loading="lazy" /></div>
@@ -67,7 +67,7 @@ export default function Home() {
     <section id="winter" className="section winter" aria-labelledby="winter-title">
       <div className="section-head" data-reveal>
         <h2 id="winter-title">New Winter Range 2026–27</h2>
-        <p>Varsity jackets and flame-print trousers for him, wide-leg jeans for her.</p>
+        <p>Varsity jackets and flame-print trousers for him, wide-leg jeans for her, and unisex hoodies and track pants for both.</p>
       </div>
       <div className="tabs" role="tablist" aria-label="Collection" data-reveal>
         {(['men', 'women'] as const).map(t => (
