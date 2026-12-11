@@ -1,31 +1,138 @@
 'use client';
 import { useState } from 'react';
-import { catalog } from './catalog';
+import Link from 'next/link';
+import { catalog, money } from './catalog';
+import { ArrowIcon, Badges, ClockIcon, Price, ReturnIcon, SwapImage, TruckIcon } from './site';
 
-const products = [['Tracksuit Set','Rs.6,500'],['Track Black/Grey','Rs.5,500'],['Core Blue/Black','Rs.5,500'],['ProLine - Men','Rs.6,200'],['SprintLine - Men','Rs.5,500']];
-const categories = ['Tracksuits','Full Sleeve T-Shirts','Tank Tops','T-Shirts'];
-const reviews = [
-  ['Hamza Ahmed','I ordered a T-shirt, trousers, and a bracelet from Andaaz, and I’m really happy with the quality. The fabric feels comfortable, the fitting is perfect, and the bracelet adds a nice touch to my everyday style.'],
-  ['Suhana Hassan','I ordered a tracksuit and bracelet from Andaaz, and both exceeded my expectations. The fabric is comfortable, the fitting is great, and the bracelet looks even better in person.'],
-  ['Suhana Hassan','What I really like about Andaaz is how simple and stylish their collection is. The fit is just right, the material feels great, and everything looks exactly as advertised.']
-];
+const jackets = catalog.filter(p => p.type === 'Varsity Jackets');
+
+const ticker = ['Leaders of bold outfits', 'Varsity jackets now in stock', 'Cash on delivery across Pakistan', 'Hassle-free returns & exchanges', 'Free shipping above Rs 5,000'];
+
+const delay = (i: number) => ({ '--i': i }) as React.CSSProperties;
+
 export default function Home() {
-  const [tab,setTab] = useState('Men');
+  const [tab, setTab] = useState<'men' | 'women'>('men');
+  const range = catalog.filter(p => p.category === tab).slice(0, 8);
+
   return <>
-    <div className="announcement">FREE SHIPPING ON ORDERS ABOVE RS 5,000</div>
-    <header><nav aria-label="Main navigation"><a href="#winter">WINTER 26-27</a><a href="/search">MEN</a><a href="#winter">WOMEN</a><a href="#winter">KIDS</a><a href="#best">LIFESTYLE</a><a className="sale" href="/search">SALE</a></nav><a className="logo" href="#top"><span>◢</span>ANDAAZ</a><div className="icons"><a href="/search" aria-label="Search">⌕</a><a href="/favorites" aria-label="Favorites">♡</a><a href="/cart" aria-label="Shopping bag">♧</a></div></header>
-    <main id="top">
-      <section className="hero hero-live"><img src="/reference/hero-clean.png" alt="Models wearing the Andaaz collection with bracelets in the foreground"/><div className="hero-copy"><h1>WEAR YOUR<br/>CONFIDENCE.</h1><p>Everyday fashion made<br/>to match your lifestyle.</p></div></section>
-      <section className="collections" aria-label="Winter collections">{['Men','Women'].map((name,i)=><a className="image-card collection-live" href="#winter" key={name}><img src={`/reference/${i?'women':'men'}.jpg`} alt=""/><div className="card-copy"><small>NEW WINTER RANGE 2026-27</small><h2>{name}&apos;s Winter</h2><p>{i?'Jackets, zip hoodies & compression layers':'Tracksuits, track jackets & fleece hoodies'}</p><span className="pill">SHOP {name.toUpperCase()}</span></div></a>)}</section>
-      <section id="winter" className="winter"><h2>New Winter Range 2026-27</h2><p>Fresh tracksuits, jackets, hoodies and compression layers for men and women.</p><div className="tabs"><button onClick={()=>setTab('Men')} aria-pressed={tab==='Men'} className={tab==='Men'?'active':''}>Men&apos;s New Winter</button><button onClick={()=>setTab('Women')} aria-pressed={tab==='Women'} className={tab==='Women'?'active':''}>Women&apos;s New Winter</button></div>{tab==='Men'?<div className="products">{products.map((p,i)=><article key={p[0]}><a href={`/product/${catalog[i].id}`}><img src={`/reference/p${i+1}.jpg`} alt={p[0]}/><h3>{p[0]}</h3></a><p>{p[1]}</p><span className={`swatch s${i}`}/></article>)}</div>:<p className="placeholder">Women&apos;s collection coming soon.</p>}<a className="black-button" href="/search">View all</a></section>
-      <section id="best" className="best"><h2>Shop Best Sellers</h2><div className="best-grid">{categories.map((name,i)=><a className="image-card category-live" href="#accessories" key={name}><img src={`/reference/cat${i+1}.jpg`} alt=""/><div className="category-copy"><h3>{name}</h3><span>Shop Now</span></div></a>)}</div></section>
-      <div className="marquee">LOVED BY OVER 75,000 CUSTOMERS　　 ★★★★★　　Hassle Free Returns &amp; Exchanges　　 ★★★★★　　LOVED BY OVER 75,000 CUSTOMERS　　 ★★★★★　　Hassle Free Returns &amp; Exchanges</div>
-      <section id="accessories" className="accessories">{['The Infinity Band, Leather Bracelet For Men','Silver Curb Link Bracelet For Men: 10mm Stainless Steel','Smooth Wrap Red Leather Bracelet'].map((name,i)=><article key={name}><img src={`/reference/bracelet${i+1}.jpg`} alt=""/><h3>{name}</h3></article>)}</section>
-      <section className="about" id="about"><p className="intro">Andaaz: Premium men&apos;s fashion featuring stylish T-shirts, trousers, and bracelets. Discover modern<br/> designs, quality craftsmanship, and everyday comfort at affordable prices across Pakistan.</p><div className="about-logo"><span>◢</span>ANDAAZ</div><div className="about-content"><img src="/reference/about.jpg" alt="Activewear collection"/><div><h2>ABOUT US</h2><p>ANDAAZ IS A PAKISTANI MEN&apos;S FASHION BRAND CREATED FOR THOSE WHO VALUE STYLE, COMFORT, AND INDIVIDUALITY. WE BELIEVE GREAT STYLE STARTS WITH CONFIDENCE, WHICH IS WHY WE FOCUS ON MODERN, VERSATILE FASHION THAT FITS EFFORTLESSLY INTO EVERYDAY LIFE.</p><p>OUR COLLECTION INCLUDES STYLISH T-SHIRTS, COMFORTABLE TROUSERS, AND PREMIUM MEN&apos;S BRACELETS, THOUGHTFULLY SELECTED TO COMPLEMENT YOUR PERSONAL STYLE.</p><p>AT ANDAAZ, IT&apos;S NOT JUST ABOUT WHAT YOU WEAR. IT&apos;S ABOUT HOW YOU CARRY YOURSELF. <b>YOUR STYLE. YOUR ANDAAZ.</b></p><a href="#top">LEARN MORE</a></div></div></section>
-      <section className="gym">{['Train Hard, Look Sharp','Move With Confidence'].map((title,i)=><a className="image-card gym-live" href="/search" key={title}><img src={`/reference/gym${i+1}-clean.jpg`} alt=""/><div className="card-copy"><h2>{title}</h2><span className="pill">SHOP NOW</span></div></a>)}</section>
-      <section className="benefits"><div><span>♧</span><h3>Free Shipping</h3><p>on orders above Rs 5,000</p></div><div><span>◇</span><h3>Hassle Free Returns &amp; Exchanges</h3><p>within 14 days of delivery</p></div><div><span>◷</span><h3>Fast Delivery</h3><p>3 to 4 working days after dispatch</p></div></section>
-      <section className="reviews-live" aria-label="Customer reviews">{reviews.map(([name,quote],i)=><article key={i}><div className="stars" aria-label="5 out of 5 stars">★★★★★ <span>5.0 rating</span></div><blockquote>“{quote}”</blockquote><strong>{name}</strong><small>Verified Customer | Karachi, Pakistan</small></article>)}</section>
-    </main>
-    <footer className="site-footer"><div className="footer-main"><div className="footer-brand"><a className="footer-mark" href="#top">◢<br/><b>ANDAAZ</b></a><p>Everyday fashion made to match your lifestyle.</p></div><div className="footer-column"><h3>EXPLORE</h3><a href="#winter">New winter range</a><a href="#best">Best sellers</a><a href="#accessories">Accessories</a><a href="#about">Our story</a></div><div className="footer-column"><h3>COLLECTIONS</h3><a href="#winter">Men</a><a href="#winter">Women</a><a href="#best">Lifestyle</a></div><div className="footer-news"><p className="footer-kicker">STAY IN THE KNOW</p><h2>Let’s get in touch.</h2><p>News, collections and inspiration from Andaaz.</p><p className="newsletter-note">Newsletter sign-up coming soon.</p></div></div><div className="footer-bottom"><span>© ANDAAZ 2026</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+    <section className="hero" aria-label="LOBO Clothing">
+      <div className="hero-media"><img src="/images/hero.jpg" alt="Four young men wearing LOBO varsity jackets in black, chocolate brown and forest green" width={1672} height={941} fetchPriority="high" /></div>
+      <div className="hero-copy">
+        <h1><span className="line"><span>Wear your</span></span><span className="line"><span>confidence.</span></span></h1>
+        <p>Everyday fashion made<br />to match your lifestyle.</p>
+        <div className="hero-actions">
+          <Link className="button" href="/search?c=jackets">Shop the varsity drop</Link>
+          <Link className="button button-ghost" href="/search">Explore all</Link>
+        </div>
+      </div>
+    </section>
+
+    <section className="drop" aria-labelledby="drop-title">
+      <div className="drop-head" data-reveal>
+        <p className="eyebrow">New drop · In stock now</p>
+        <h2 id="drop-title">The Varsity Collection</h2>
+        <p>Three bold colourways. Cream sleeves, striped trims and the LOBO wolf on the chest — now <s>{money(2500)}</s> <strong>{money(1999)}</strong>.</p>
+      </div>
+      <div className="drop-grid">
+        {jackets.map((p, i) => (
+          <Link className="drop-card" href={`/product/${p.id}`} key={p.id} data-reveal style={delay(i)}>
+            <div className="media swap"><SwapImage src={p.images[2].src} hover={p.images[0].src} alt={`Model wearing the ${p.name}`} /></div>
+            <div className="drop-meta">
+              <span>{p.color.split(' / ')[0]}</span>
+              <Price product={p} />
+            </div>
+          </Link>
+        ))}
+      </div>
+      <div className="drop-cta" data-reveal><Link className="button button-light" href="/search?c=jackets">Shop varsity jackets <ArrowIcon /></Link></div>
+    </section>
+
+    <section className="collections" aria-label="Collections">
+      {[
+        { name: 'Men', image: '/images/collection-men.jpg', copy: 'Varsity jackets & flame-print trousers', href: '/search?c=men' },
+        { name: 'Women', image: '/images/collection-women.jpg', copy: 'Wide-leg jeans in black & light blue', href: '/search?c=women' },
+      ].map((c, i) => (
+        <Link className="image-card collection-card" href={c.href} key={c.name} data-reveal style={delay(i)}>
+          <div className="media"><img src={c.image} alt="" width={1448} height={1086} loading="lazy" /></div>
+          <div className="card-copy">
+            <small>New winter range 2026–27</small>
+            <h2>{c.name}&apos;s Winter</h2>
+            <p>{c.copy}</p>
+            <span className="pill">Shop {c.name.toLowerCase()}</span>
+          </div>
+        </Link>
+      ))}
+    </section>
+
+    <section id="winter" className="section winter" aria-labelledby="winter-title">
+      <div className="section-head" data-reveal>
+        <h2 id="winter-title">New Winter Range 2026–27</h2>
+        <p>Varsity jackets and flame-print trousers for him, wide-leg jeans for her.</p>
+      </div>
+      <div className="tabs" role="tablist" aria-label="Collection" data-reveal>
+        {(['men', 'women'] as const).map(t => (
+          <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? 'active' : ''} onClick={() => setTab(t)}>
+            {t === 'men' ? 'Men’s New Winter' : 'Women’s New Winter'}
+          </button>
+        ))}
+      </div>
+      <div className="tab-panel" key={tab} role="tabpanel">
+        {range.length ? (
+          <div className="product-grid">
+            {range.map((p, i) => (
+              <article className="product-card" key={p.id} data-reveal style={delay(i % 4)}>
+                <Link href={`/product/${p.id}`}>
+                  <div className="media swap">
+                    <SwapImage src={p.images[0].src} hover={p.images[1]?.src} alt={p.name} />
+                    <Badges product={p} />
+                  </div>
+                  <h3>{p.name}</h3>
+                </Link>
+                <p><Price product={p} /></p>
+                <span className="swatch" style={{ background: p.swatch }} title={p.color} />
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div className="coming-soon">
+            <p className="eyebrow">Coming soon</p>
+            <h3>Women’s denim is on its way.</h3>
+            <p>Wide-leg and cargo jeans are landing soon. Check back for the drop.</p>
+          </div>
+        )}
+      </div>
+      <Link className="button" href={`/search?c=${tab}`}>View all</Link>
+    </section>
+
+    <div className="ticker" role="marquee" aria-label={ticker.join(', ')}>
+      <div className="ticker-track" aria-hidden="true">
+        {[0, 1].map(k => <div className="ticker-group" key={k}>{ticker.map(t => <span key={t}>{t}<i>★</i></span>)}</div>)}
+      </div>
+    </div>
+
+    <section className="section about" id="about" aria-labelledby="about-title">
+      <p className="intro" data-reveal>LOBO Clothing: premium men&apos;s fashion featuring bold varsity jackets and everyday essentials. Modern designs, quality craftsmanship and everyday comfort at affordable prices across Pakistan.</p>
+      <div className="about-logo" data-reveal><img src="/brand/lobo-logo-black.png" alt="LOBO Clothing" width={1247} height={454} /></div>
+      <div className="about-content">
+        <div className="about-media media" data-reveal><img src="/images/about-man.jpg" alt="A man in a blue LOBO T-shirt and black trousers stretching outdoors" width={475} height={845} loading="lazy" /></div>
+        <div className="about-text" data-reveal style={delay(1)}>
+          <h2 id="about-title">About us</h2>
+          <p>LOBO is a Pakistani men&apos;s fashion brand created for those who value style, comfort and individuality. We believe great style starts with confidence, which is why we focus on modern, versatile fashion that fits effortlessly into everyday life.</p>
+          <p>Our collection includes bold varsity jackets and everyday essentials, thoughtfully selected to complement your personal style.</p>
+          <p>At LOBO, it&apos;s not just about what you wear. It&apos;s about how you carry yourself. <b>Your style. Your LOBO.</b></p>
+          <Link className="text-link" href="/search">Explore the collection <ArrowIcon /></Link>
+        </div>
+      </div>
+    </section>
+
+    <section className="benefits" aria-label="Why shop with LOBO">
+      {[
+        { icon: <TruckIcon />, title: 'Free Shipping', copy: 'On orders above Rs 5,000' },
+        { icon: <ReturnIcon />, title: 'Hassle-Free Returns & Exchanges', copy: 'Within 14 days of delivery' },
+        { icon: <ClockIcon />, title: 'Fast Delivery', copy: '3 to 4 working days after dispatch' },
+      ].map((b, i) => (
+        <div key={b.title} data-reveal style={delay(i)}>{b.icon}<h3>{b.title}</h3><p>{b.copy}</p></div>
+      ))}
+    </section>
   </>;
 }

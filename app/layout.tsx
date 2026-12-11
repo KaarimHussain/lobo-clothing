@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css";
-import "./polish.css";
-import "./store.css";
+import "./site.css";
+import { MotionRoot, SiteFooter, SiteHeader } from "./site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -10,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Andaaz | Wear Your Confidence",
-  description: "Everyday fashion made to match your lifestyle.",
+  title: "LOBO Clothing | Wear Your Confidence",
+  description: "LOBO Clothing — leaders of bold outfits. Varsity jackets and everyday fashion with cash on delivery across Pakistan.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -21,7 +20,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={inter.variable}
     >
-      <body>{children}</body>
+      <body>
+        <a className="skip-link" href="#main">Skip to content</a>
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
+        <MotionRoot />
+      </body>
     </html>
   );
 }
